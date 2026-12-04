@@ -12,12 +12,12 @@ const champRecherche = document.getElementById("recherche");
 let planches = [];
 
 // Construit le HTML d'une carte planche (même structure que la maquette validée).
+// Chaque planche a sa propre photo (planche.image dans data.json), affichée
+// a gauche du texte. alt="" : decorative, le nom/marque a cote dit deja ce que c'est.
 function carteHTML(planche) {
   return `
     <article class="row" data-niveau="${planche.niveau}" data-style="${planche.style}">
-      <svg class="picto" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.2" aria-hidden="true">
-        <ellipse cx="12" cy="12" rx="9" ry="3.2" transform="rotate(-20 12 12)"></ellipse>
-      </svg>
+      <img class="picto" src="${planche.image}" alt="" width="64" height="64" loading="lazy">
       <div class="info">
         <h3 class="name">${planche.marque} ${planche.modele}</h3>
         <p class="meta">${planche.niveau} &middot; ${planche.style}</p>
