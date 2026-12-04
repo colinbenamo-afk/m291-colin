@@ -360,3 +360,30 @@ body {
     animation: none !important;
   }
 }
+
+/* icônes SVG (semaine 14) */
+.search-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 24rem;
+}
+
+.search-input-wrap input[type="search"] {
+  max-width: none;
+  flex: 1;
+}
+
+.search-input-wrap img {
+  flex-shrink: 0;
+}
+
+.contact button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.contact button img {
+  flex-shrink: 0;
+}

@@ -39,7 +39,10 @@
 
     <div class="search-field">
       <label for="recherche">Rechercher une planche</label>
-      <input type="search" id="recherche" placeholder="Ex: Burton, Custom&hellip;">
+      <div class="search-input-wrap">
+        <img src="icones/loupe.svg" alt="" width="18" height="18">
+        <input type="search" id="recherche" placeholder="Ex: Burton, Custom&hellip;">
+      </div>
     </div>
 
     <section class="list" id="liste-planches">
@@ -57,7 +60,7 @@
         <label for="champ-message">Votre question</label>
         <textarea id="champ-message" required></textarea>
 
-        <button type="submit">Envoyer</button>
+        <button type="submit"><img src="icones/envoyer.svg" alt="" width="16" height="16"> Envoyer</button>
         <p id="confirmation" hidden>&#9989; Merci, votre question a bien &eacute;t&eacute; envoy&eacute;e.</p>
       </form>
     </section>
