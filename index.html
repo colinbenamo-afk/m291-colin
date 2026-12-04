@@ -11,38 +11,44 @@
 </head>
 <body>
   <header class="topbar">
-    <h1 class="brand">BoardMatch</h1>
     <nav class="catalog-switch" aria-label="Changer de catalogue">
       <a href="index.html" class="switch-link is-active">Planches</a>
       <a href="fixations.html" class="switch-link">Fixations</a>
     </nav>
-    <nav class="filters" aria-label="Filtrer les planches">
-      <label class="visually-hidden" for="filtre-niveau">Filtrer par niveau</label>
-      <select id="filtre-niveau" class="filter-field">
-        <option value="">Niveau &#9662;</option>
-        <option value="Expert">Expert</option>
-        <option value="Interm&eacute;diaire">Interm&eacute;diaire</option>
-        <option value="D&eacute;butant">D&eacute;butant</option>
-      </select>
-      <label class="visually-hidden" for="filtre-style">Filtrer par style</label>
-      <select id="filtre-style" class="filter-field">
-        <option value="">Style &#9662;</option>
-        <option value="Freestyle">Freestyle</option>
-        <option value="All-mountain">All-mountain</option>
-        <option value="Freeride">Freeride</option>
-      </select>
-    </nav>
   </header>
 
   <main>
+    <div class="hero">
+      <img src="images/hero.jpg" srcset="images/hero-800.jpg 800w, images/hero.jpg 1600w" sizes="100vw" alt="Snowboardeur les bras lev&eacute;s descendant une pente de neige poudreuse" width="1600" height="2400">
+      <h1 class="brand"><img src="images/logo-boardmatch.png" alt="BoardMatch &mdash; Choose your board" width="1200" height="300"></h1>
+    </div>
+
     <h2 class="visually-hidden">Liste des planches disponibles</h2>
 
-    <div class="search-field">
-      <label for="recherche">Rechercher une planche</label>
-      <div class="search-input-wrap">
-        <img src="icones/loupe.svg" alt="" width="18" height="18">
-        <input type="search" id="recherche" placeholder="Ex: Burton, Custom&hellip;">
+    <div class="toolbar">
+      <div class="search-field">
+        <label for="recherche">Rechercher une planche</label>
+        <div class="search-input-wrap">
+          <img src="icones/loupe.svg" alt="" width="18" height="18">
+          <input type="search" id="recherche" placeholder="Ex: Burton, Custom&hellip;">
+        </div>
       </div>
+      <nav class="filters" aria-label="Filtrer les planches">
+        <label class="visually-hidden" for="filtre-niveau">Filtrer par niveau</label>
+        <select id="filtre-niveau" class="filter-field">
+          <option value="">Niveau &#9662;</option>
+          <option value="Expert">Expert</option>
+          <option value="Interm&eacute;diaire">Interm&eacute;diaire</option>
+          <option value="D&eacute;butant">D&eacute;butant</option>
+        </select>
+        <label class="visually-hidden" for="filtre-style">Filtrer par style</label>
+        <select id="filtre-style" class="filter-field">
+          <option value="">Style &#9662;</option>
+          <option value="Freestyle">Freestyle</option>
+          <option value="All-mountain">All-mountain</option>
+          <option value="Freeride">Freeride</option>
+        </select>
+      </nav>
     </div>
 
     <section class="list" id="liste-planches">

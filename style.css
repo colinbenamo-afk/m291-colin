@@ -136,10 +136,14 @@ body {
 }
 
 .picto {
-  width: 1.375rem;
-  height: 1.375rem;
+  width: 4rem;
+  height: 4rem;
   margin-right: var(--space-3);
   flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  border: 0.0625rem solid var(--color-border-soft);
+  background: var(--color-bg);
 }
 
 .info {
@@ -184,7 +188,6 @@ body {
   }
 
   .row {
-    flex-direction: column;
     align-items: flex-start;
     border: 0.0625rem solid var(--color-border);
     padding: 1.25rem;
@@ -196,14 +199,15 @@ body {
   }
 
   .picto {
-    width: 2.25rem;
-    height: 2.25rem;
-    margin-right: 0;
-    margin-bottom: 0.875rem;
+    width: 6rem;
+    height: 6rem;
+    margin-right: var(--space-3);
+    margin-bottom: 0;
   }
 
   .price {
-    margin-top: var(--space-2);
+    margin-left: var(--space-2);
+    white-space: nowrap;
   }
 }
 
@@ -386,4 +390,91 @@ body {
 
 .contact button img {
   flex-shrink: 0;
+}
+
+/* hero : image recadrée, centrée sur le snowboardeur */
+.hero {
+  position: relative;
+  width: 100%;
+}
+
+.hero .brand {
+  position: absolute;
+  top: 50%;
+  right: 6%;
+  transform: translateY(-50%);
+  margin: 0;
+  font-size: clamp(1.75rem, 6vw, 5rem);
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: clamp(18rem, 60vh, 32rem);
+  object-fit: cover;
+  object-position: 50% 58%;
+}
+
+/* pas d'espace au-dessus du menu quand il est le premier élément de l'en-tête */
+.topbar:has(> .catalog-switch:first-child) {
+  padding-top: 0;
+}
+
+.topbar > .catalog-switch:first-child {
+  margin-top: 0;
+  border-top: 0;
+}
+
+/* barre sous l'image : recherche à gauche, filtres à droite */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+  max-width: 68.75rem;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4);
+}
+
+.toolbar .search-field {
+  flex: 1 1 16rem;
+  max-width: 24rem;
+  margin: 0;
+  padding: 0;
+}
+
+.toolbar .filters {
+  flex: 1 1 16rem;
+  justify-content: flex-end;
+  max-width: 28rem;
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+}
+
+.topbar {
+  padding-bottom: 0;
+}
+
+/* petit espace entre l en-tête et l image */
+.hero {
+  margin-top: var(--space-3);
+}
+
+/* logo posé sur la photo, à la place du texte */
+.hero .brand {
+  right: 4%;
+  width: min(45%, 32rem);
+}
+
+.hero .brand img {
+  width: 100%;
+  height: auto;
+}
+
+/* logo aligné sur les filtres : même bord droit et même largeur que Niveau + Style */
+.hero .brand {
+  right: calc(max(0px, (100% - 68.75rem) / 2) + var(--space-4));
+  width: min(45%, 28rem);
 }
